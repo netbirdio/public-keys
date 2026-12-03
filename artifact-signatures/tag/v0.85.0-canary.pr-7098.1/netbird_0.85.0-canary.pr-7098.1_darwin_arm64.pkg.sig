@@ -1,0 +1,1 @@
+{"signature":"3kaSzT/q2YQulskKK4mM2yHb2rdjvq306ejuAzX1IEkDHl2YPWLBt/hCFiOsNPS81x5o47nAjEQ9fKIo8ZTlAw==","timestamp":"2026-12-03T19:06:10.978547253Z","key_id":"e1807fe59b3b1fb1","algorithm":"ed25519","hash_algo":"blake2s"}
